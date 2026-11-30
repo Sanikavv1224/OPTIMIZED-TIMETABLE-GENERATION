@@ -1,0 +1,382 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae20dc826bac04bd88cbec0"
+    },
+    "faculty": {
+      "$oid": "6ae1d34a26bac04bd88cb698"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T14:59:20.469Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:59:20.469Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20ddf26bac04bd88cbec8"
+    },
+    "faculty": {
+      "$oid": "6ae1d34a26bac04bd88cb698"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T14:59:43.213Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:59:43.213Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20df326bac04bd88cbed0"
+    },
+    "faculty": {
+      "$oid": "6ae1d34a26bac04bd88cb698"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T15:00:03.985Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T15:00:03.985Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20e0626bac04bd88cbed8"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T15:00:22.825Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T15:00:22.825Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20e1b26bac04bd88cbee0"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T15:00:43.206Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T15:00:43.206Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20e2f26bac04bd88cbee8"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T15:01:03.273Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T15:01:03.273Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20e4326bac04bd88cbef0"
+    },
+    "faculty": {
+      "$oid": "6ae1d94426bac04bd88cb887"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T15:01:23.393Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T15:01:23.393Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20e7126bac04bd88cbef8"
+    },
+    "faculty": {
+      "$oid": "6ae1d94426bac04bd88cb887"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T15:02:10Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T15:02:10Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20e8326bac04bd88cbf00"
+    },
+    "faculty": {
+      "$oid": "6ae1d94426bac04bd88cb887"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T15:02:27.717Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T15:02:27.717Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20f3626bac04bd88cbf08"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T15:05:26.390Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T15:05:26.390Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20f4526bac04bd88cbf10"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T15:05:41.907Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T15:05:41.907Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20f5726bac04bd88cbf18"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T15:05:59.929Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T15:05:59.929Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20fd826bac04bd88cbf20"
+    },
+    "faculty": {
+      "$oid": "6ae1d98326bac04bd88cb891"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T15:08:08.916Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T15:08:08.916Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20fea26bac04bd88cbf28"
+    },
+    "faculty": {
+      "$oid": "6ae1d98326bac04bd88cb891"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T15:08:26.570Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T15:08:26.570Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20ffd26bac04bd88cbf30"
+    },
+    "faculty": {
+      "$oid": "6ae1d98326bac04bd88cb891"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-28T15:08:45.124Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T15:08:45.124Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ac22bdb2c1958b268468"
+    },
+    "faculty": {
+      "$oid": "6ae1d94426bac04bd88cb887"
+    },
+    "dayOfWeek": "Saturday",
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-30T14:39:30.963Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:39:30.963Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae4abefbdb2c1958b268458"
+    },
+    "faculty": {
+      "$oid": "6ae1d34a26bac04bd88cb698"
+    },
+    "dayOfWeek": "Saturday",
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-30T14:38:39.549Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:38:39.549Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ac07bdb2c1958b268460"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "dayOfWeek": "Saturday",
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-30T14:39:03.098Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:39:03.098Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae4acb9bdb2c1958b268508"
+    },
+    "faculty": {
+      "$oid": "6ae1d98326bac04bd88cb891"
+    },
+    "dayOfWeek": "Saturday",
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-30T14:42:01.272Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:44:47.448Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae4aca6bdb2c1958b268500"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "dayOfWeek": "Saturday",
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "status": "available",
+    "createdAt": {
+      "$date": "2026-10-30T14:41:42.844Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:45:00.064Z"
+    },
+    "__v": 0
+  }
+]

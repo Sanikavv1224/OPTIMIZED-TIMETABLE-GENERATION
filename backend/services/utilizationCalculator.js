@@ -16,8 +16,9 @@
 //      instead of dividing by zero.
 // Pure functions: no database access.
 
+const { idOf } = require('./constraintValidator');
+
 const slotKey = (day, start, end) => `${day}|${start}|${end}`;
-const idOf = (x) => (x && x._id !== undefined ? String(x._id) : String(x));
 
 const round2 = (n) => Math.round(n * 100) / 100;
 

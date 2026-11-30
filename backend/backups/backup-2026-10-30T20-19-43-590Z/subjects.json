@@ -1,0 +1,142 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae2050926bac04bd88cbd87"
+    },
+    "subjectCode": "CS301",
+    "subjectName": "DATA STRUCTURES",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "theory",
+    "periodsPerWeek": 4,
+    "periodsPerSession": 1,
+    "faculty": [
+      {
+        "$oid": "6ae1d34a26bac04bd88cb698"
+      },
+      {
+        "$oid": "6ae1d37426bac04bd88cb69d"
+      }
+    ],
+    "requiresLab": false,
+    "createdAt": {
+      "$date": "2026-10-28T14:22:01.917Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:22:01.917Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae2055e26bac04bd88cbd8f"
+    },
+    "subjectCode": "CS302",
+    "subjectName": "DBMS",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [
+      {
+        "$oid": "6ae1d37426bac04bd88cb69d"
+      },
+      {
+        "$oid": "6ae1d94426bac04bd88cb887"
+      }
+    ],
+    "requiresLab": false,
+    "createdAt": {
+      "$date": "2026-10-28T14:23:26.243Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:25:07.990Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae2059626bac04bd88cbd97"
+    },
+    "subjectCode": "CS303",
+    "subjectName": "COMPUTER NETWORKS",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "theory",
+    "periodsPerWeek": 4,
+    "periodsPerSession": 1,
+    "faculty": [
+      {
+        "$oid": "6ae1d34a26bac04bd88cb698"
+      },
+      {
+        "$oid": "6ae1d96626bac04bd88cb88c"
+      }
+    ],
+    "requiresLab": false,
+    "createdAt": {
+      "$date": "2026-10-28T14:24:22.614Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:24:49.381Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae205f726bac04bd88cbdaf"
+    },
+    "subjectCode": "CS304",
+    "subjectName": "OPERATING SYSTEM",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [
+      {
+        "$oid": "6ae1d94426bac04bd88cb887"
+      },
+      {
+        "$oid": "6ae1d98326bac04bd88cb891"
+      }
+    ],
+    "requiresLab": false,
+    "createdAt": {
+      "$date": "2026-10-28T14:25:59.793Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:25:59.793Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae2061f26bac04bd88cbdb7"
+    },
+    "subjectCode": "CS305",
+    "subjectName": "SEPM",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "theory",
+    "periodsPerWeek": 4,
+    "periodsPerSession": 1,
+    "faculty": [
+      {
+        "$oid": "6ae1d96626bac04bd88cb88c"
+      },
+      {
+        "$oid": "6ae1d98326bac04bd88cb891"
+      }
+    ],
+    "requiresLab": false,
+    "createdAt": {
+      "$date": "2026-10-28T14:26:39.928Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:26:39.928Z"
+    },
+    "__v": 0
+  }
+]

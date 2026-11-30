@@ -1,0 +1,1217 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683e7"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae2050926bac04bd88cbd87"
+    },
+    "faculty": {
+      "$oid": "6ae1d34a26bac04bd88cb698"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.828Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.828Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b268402"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae2059626bac04bd88cbd97"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "11:15",
+    "endTime": "12:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b268406"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae2061f26bac04bd88cbdb7"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b26840f"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae205f726bac04bd88cbdaf"
+    },
+    "faculty": {
+      "$oid": "6ae1d98326bac04bd88cb891"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683f0"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae2059626bac04bd88cbd97"
+    },
+    "faculty": {
+      "$oid": "6ae1d34a26bac04bd88cb698"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "12:15",
+    "endTime": "13:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683fe"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae2055e26bac04bd88cbd8f"
+    },
+    "faculty": {
+      "$oid": "6ae1d94426bac04bd88cb887"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b268409"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae2050926bac04bd88cbd87"
+    },
+    "faculty": {
+      "$oid": "6ae1d34a26bac04bd88cb698"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "11:15",
+    "endTime": "12:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683ff"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae2055e26bac04bd88cbd8f"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b268408"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae2050926bac04bd88cbd87"
+    },
+    "faculty": {
+      "$oid": "6ae1d34a26bac04bd88cb698"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "11:15",
+    "endTime": "12:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b26840a"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae2050926bac04bd88cbd87"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b26840d"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae2055e26bac04bd88cbd8f"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "12:15",
+    "endTime": "13:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b268404"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae205f726bac04bd88cbdaf"
+    },
+    "faculty": {
+      "$oid": "6ae1d94426bac04bd88cb887"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b26840e"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae2055e26bac04bd88cbd8f"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "11:15",
+    "endTime": "12:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b268411"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae2059626bac04bd88cbd97"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b268401"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae2059626bac04bd88cbd97"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "11:15",
+    "endTime": "12:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b268405"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae2061f26bac04bd88cbdb7"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683fd"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae2061f26bac04bd88cbdb7"
+    },
+    "faculty": {
+      "$oid": "6ae1d98326bac04bd88cb891"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b26840c"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae2055e26bac04bd88cbd8f"
+    },
+    "faculty": {
+      "$oid": "6ae1d94426bac04bd88cb887"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b268410"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae2059626bac04bd88cbd97"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "12:15",
+    "endTime": "13:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683e8"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae2050926bac04bd88cbd87"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "11:15",
+    "endTime": "12:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.829Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.829Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683ec"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae2055e26bac04bd88cbd8f"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "11:15",
+    "endTime": "12:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683f8"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae2050926bac04bd88cbd87"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683fb"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae2061f26bac04bd88cbdb7"
+    },
+    "faculty": {
+      "$oid": "6ae1d98326bac04bd88cb891"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683e9"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae2050926bac04bd88cbd87"
+    },
+    "faculty": {
+      "$oid": "6ae1d34a26bac04bd88cb698"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.829Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.829Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b268403"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae205f726bac04bd88cbdaf"
+    },
+    "faculty": {
+      "$oid": "6ae1d94426bac04bd88cb887"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "12:15",
+    "endTime": "13:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683ef"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae205f726bac04bd88cbdaf"
+    },
+    "faculty": {
+      "$oid": "6ae1d94426bac04bd88cb887"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683f7"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae2061f26bac04bd88cbdb7"
+    },
+    "faculty": {
+      "$oid": "6ae1d98326bac04bd88cb891"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683fa"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae2050926bac04bd88cbd87"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "12:15",
+    "endTime": "13:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b26840b"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae2050926bac04bd88cbd87"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683ee"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae2059626bac04bd88cbd97"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "12:15",
+    "endTime": "13:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683f2"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae205f726bac04bd88cbdaf"
+    },
+    "faculty": {
+      "$oid": "6ae1d94426bac04bd88cb887"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683f1"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae2059626bac04bd88cbd97"
+    },
+    "faculty": {
+      "$oid": "6ae1d34a26bac04bd88cb698"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "12:15",
+    "endTime": "13:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683f9"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae2050926bac04bd88cbd87"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "12:15",
+    "endTime": "13:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683ea"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae2050926bac04bd88cbd87"
+    },
+    "faculty": {
+      "$oid": "6ae1d34a26bac04bd88cb698"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683eb"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae2055e26bac04bd88cbd8f"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b268407"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae2061f26bac04bd88cbdb7"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b268413"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae2059626bac04bd88cbd97"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683f3"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae205f726bac04bd88cbdaf"
+    },
+    "faculty": {
+      "$oid": "6ae1d94426bac04bd88cb887"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "11:15",
+    "endTime": "12:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683f6"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae2061f26bac04bd88cbdb7"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b268412"
+    },
+    "section": {
+      "$oid": "6ae2073126bac04bd88cbdcc"
+    },
+    "subject": {
+      "$oid": "6ae2059626bac04bd88cbd97"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "classroom": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "12:15",
+    "endTime": "13:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683ed"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae2055e26bac04bd88cbd8f"
+    },
+    "faculty": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.830Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683f5"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae2059626bac04bd88cbd97"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683fc"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae2055e26bac04bd88cbd8f"
+    },
+    "faculty": {
+      "$oid": "6ae1d94426bac04bd88cb887"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b268400"
+    },
+    "section": {
+      "$oid": "6ae2070826bac04bd88cbdc7"
+    },
+    "subject": {
+      "$oid": "6ae2059626bac04bd88cbd97"
+    },
+    "faculty": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "classroom": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "11:15",
+    "endTime": "12:15",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4ab95bdb2c1958b2683f4"
+    },
+    "section": {
+      "$oid": "6ae206e726bac04bd88cbdc2"
+    },
+    "subject": {
+      "$oid": "6ae205f726bac04bd88cbdaf"
+    },
+    "faculty": {
+      "$oid": "6ae1d98326bac04bd88cb891"
+    },
+    "classroom": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T14:37:09.831Z"
+    }
+  }
+]

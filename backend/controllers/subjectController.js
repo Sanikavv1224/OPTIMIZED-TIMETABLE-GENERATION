@@ -11,6 +11,7 @@ module.exports = createCrudController({
   resourceName: 'Subject',
   createFields: [
     'subjectCode',
+    'courseCode',
     'subjectName',
     'department',
     'semester',
@@ -26,21 +27,33 @@ module.exports = createCrudController({
   sort: { subjectCode: 1 },
 
   // Make sure every referenced faculty id is well-formed and really exists.
-  beforeSave: async (data) => {
-    if (data.faculty === undefined) return; // not being set (e.g. a partial update)
-    if (!Array.isArray(data.faculty) || data.faculty.length === 0) {
-      throw new AppError('faculty must be a non-empty array of faculty _id values', 400);
-    }
-    const bad = data.faculty.filter((id) => typeof id !== 'string' || !OBJECT_ID_REGEX.test(id));
-    if (bad.length) {
-      throw new AppError('faculty contains an invalid ObjectId', 400);
-    }
-    const unique = [...new Set(data.faculty)];
-    const found = await Faculty.countDocuments({ _id: { $in: unique } });
-    if (found !== unique.length) {
-      throw new AppError('One or more faculty ids do not exist', 400);
-    }
-  },
+ beforeSave: async (data) => {
+  if (data.faculty === undefined) return;
+
+  if (!Array.isArray(data.faculty)) {
+    throw new AppError('faculty must be an array of faculty _id values', 400);
+  }
+
+  const bad = data.faculty.filter(
+    (id) => typeof id !== 'string' || !OBJECT_ID_REGEX.test(id)
+  );
+
+  if (bad.length) {
+    throw new AppError('faculty contains an invalid ObjectId', 400);
+  }
+
+  const unique = [...new Set(data.faculty)];
+
+  if (unique.length !== data.faculty.length) {
+    throw new AppError('faculty must not contain duplicate faculty ids', 400);
+  }
+
+  const found = await Faculty.countDocuments({ _id: { $in: unique } });
+
+  if (found !== unique.length) {
+    throw new AppError('One or more faculty ids do not exist', 400);
+  }
+},
 
   checkBeforeDelete: async (doc) => {
     if (await Timetable.exists({ subject: doc._id })) {

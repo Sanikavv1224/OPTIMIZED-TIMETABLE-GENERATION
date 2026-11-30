@@ -36,6 +36,12 @@ const {
   isTeachingSlot,
   timeToMinutes,
   auditTimetable,
+  isFacultyAvailable,
+  timesOverlap,
+  isSameSection,
+  isSameSubject,
+  isSameClassroom,
+  isSameFaculty,
 } = require('./constraintValidator');
 
 const HARD_CONSTRAINTS = [
@@ -88,36 +94,243 @@ function buildCandidates(days, size) {
   return candidates;
 }
 
+// Try to place a bundle of simultaneous elective sessions at candidate slot `cand`
+function tryScheduleBundle({
+  cand,
+  section,
+  groups,
+  classrooms,
+  availabilityByFaculty,
+  placed,
+  timeSlots,
+  allFaculty = null,
+  allSections = null,
+  subjects = null,
+}) {
+  const slot = cand.slots[0];
+  const secId = idOf(section._id || section);
+
+  // 1. Check if section already has any regular whole-section class at this slot
+  const sectionBusy = placed.some(
+    (e) =>
+      isSameSection(e.section, section, section, allSections) &&
+      e.dayOfWeek === slot.dayOfWeek &&
+      timesOverlap(e.startTime, e.endTime, slot.startTime, slot.endTime) &&
+      !e.electiveGroup
+  );
+  if (sectionBusy) return null;
+
+  // 2. Candidate theory classrooms
+  const theoryRooms = classrooms
+    .filter((r) => r.roomType === 'classroom')
+    .sort((a, b) => a.capacity - b.capacity || String(a.roomId).localeCompare(String(b.roomId)));
+
+  // Backtracking search: find distinct room and distinct faculty for each group
+  function assignGroup(gIdx, usedRooms, usedFaculty, assignedEntries) {
+    if (gIdx >= groups.length) return assignedEntries;
+
+    const g = groups[gIdx];
+    const suitableRooms = theoryRooms.filter(
+      (r) => !usedRooms.has(idOf(r._id)) && Number(r.capacity) >= Number(g.studentCount)
+    );
+
+    for (const facId of g.facultyIds) {
+      if (usedFaculty.has(facId)) continue;
+      const facAvail = availabilityByFaculty.get(facId) || [];
+      const testEntry = {
+        section: secId,
+        subject: idOf(g.subject._id || g.subject),
+        faculty: facId,
+        classroom: null,
+        dayOfWeek: slot.dayOfWeek,
+        startTime: slot.startTime,
+        endTime: slot.endTime,
+        electiveGroup: g.group,
+        studentCount: g.studentCount,
+      };
+      if (!isFacultyAvailable(testEntry, facAvail)) continue;
+
+      for (const room of suitableRooms) {
+        const fullEntry = { ...testEntry, classroom: idOf(room._id) };
+        const problems = validateEntry({
+          entry: fullEntry,
+          section,
+          subject: g.subject,
+          classroom: room,
+          timeSlots,
+          availabilityRecords: facAvail,
+          existingEntries: [...placed, ...assignedEntries],
+          classrooms,
+          allFaculty,
+          allSections,
+          subjects,
+        });
+
+        if (problems.length === 0) {
+          usedRooms.add(idOf(room._id));
+          usedFaculty.add(facId);
+          assignedEntries.push(fullEntry);
+
+          const result = assignGroup(gIdx + 1, usedRooms, usedFaculty, assignedEntries);
+          if (result) return result;
+
+          // Backtrack
+          assignedEntries.pop();
+          usedRooms.delete(idOf(room._id));
+          usedFaculty.delete(facId);
+        }
+      }
+    }
+    return null;
+  }
+
+  return assignGroup(0, new Set(), new Set(), []);
+}
+
 // One "session" = one block of periodsPerSession periods that must be placed together.
-function buildSessions(sections, subjects) {
+// Supports both regular sessions and simultaneous Semester-5 elective bundles.
+function buildSessions(sections, subjects, sectionSubjectsMap, electiveGroups, sectionFacultyMap) {
   const sessions = [];
+  const subjectMapByCode = new Map(subjects.map((s) => [s.subjectCode, s]));
+
   for (const section of sections) {
-    for (const subject of subjectsForSection(section, subjects)) {
+    const sId = idOf(section._id || section);
+    const secCode = section.sectionId;
+
+    // Check if this section has Semester 5 elective groups configured or applicable
+    const hasS5Electives =
+      (electiveGroups && (electiveGroups[sId] || electiveGroups[secCode])) ||
+      (Number(section.semester) === 5 && subjectMapByCode.has('24CS562') && subjectMapByCode.has('24CS563'));
+
+    const s5ElectiveConfig = hasS5Electives
+      ? (electiveGroups && (electiveGroups[sId] || electiveGroups[secCode])) || [
+          { group: 'Group 1', subjectCode: '24CS562' },
+          { group: 'Group 2', subjectCode: '24CS562' },
+          { group: 'Group 3', subjectCode: '24CS563' },
+        ]
+      : null;
+
+    let sectionSubjects =
+      sectionSubjectsMap && (sectionSubjectsMap[sId] || sectionSubjectsMap[secCode])
+        ? sectionSubjectsMap[sId] || sectionSubjectsMap[secCode]
+        : subjectsForSection(section, subjects);
+
+    // If section has S5 elective groups, separate out 24CS562 and 24CS563 from regular whole-section sessions
+    if (s5ElectiveConfig && s5ElectiveConfig.length > 0) {
+      sectionSubjects = sectionSubjects.filter(
+        (s) => s.subjectCode !== '24CS562' && s.subjectCode !== '24CS563'
+      );
+    }
+
+    // 1. Regular subjects
+    const secFacultyCfg =
+      sectionFacultyMap && (sectionFacultyMap[sId] || sectionFacultyMap[secCode])
+        ? sectionFacultyMap[sId] || sectionFacultyMap[secCode]
+        : null;
+
+    for (const subject of sectionSubjects) {
+      const subId = idOf(subject._id || subject);
+      const subCode = subject.subjectCode;
+      const assignedFacIds =
+        secFacultyCfg && (secFacultyCfg[subId] || secFacultyCfg[subCode])
+          ? secFacultyCfg[subId] || secFacultyCfg[subCode]
+          : (subject.faculty || []).map(idOf);
+
+      const scopedSubject =
+        assignedFacIds && assignedFacIds.length > 0
+          ? { ...subject, faculty: assignedFacIds }
+          : subject;
+
       const size = subject.periodsPerSession || 1;
       const count = Math.floor(subject.periodsPerWeek / size);
       for (let index = 0; index < count; index += 1) {
-        sessions.push({ section, subject, size, index });
+        sessions.push({
+          type: 'regular',
+          section,
+          subject: scopedSubject,
+          facultyIds: assignedFacIds,
+          size,
+          index,
+        });
+      }
+    }
+
+    // 2. Synchronized Elective Bundles (if applicable)
+    if (s5ElectiveConfig && s5ElectiveConfig.length > 0) {
+      const groups = s5ElectiveConfig.map((cfg) => {
+        const sub = subjectMapByCode.get(cfg.subjectCode) || cfg.subject;
+        const facIds = cfg.facultyId
+          ? [idOf(cfg.facultyId)]
+          : cfg.facultyIds
+          ? cfg.facultyIds.map(idOf)
+          : (sub?.faculty || []).map(idOf);
+        const count =
+          cfg.studentCount !== undefined && cfg.studentCount !== null
+            ? Number(cfg.studentCount)
+            : Math.ceil(Number(section.studentCount) / 3);
+        return {
+          group: cfg.group,
+          subject: sub,
+          facultyIds: facIds,
+          studentCount: count,
+        };
+      });
+
+      // Both 24CS562 and 24CS563 have 3 periodsPerWeek, periodsPerSession: 1
+      const bundleCount = 3;
+      for (let index = 0; index < bundleCount; index += 1) {
+        sessions.push({
+          type: 'bundle',
+          section,
+          size: 1,
+          index,
+          groups,
+        });
       }
     }
   }
-  // Hardest first: longer sessions, then subjects with fewer teachers, then bigger sections.
-  // The final tie-breakers keep the result deterministic (same input -> same timetable).
-  sessions.sort(
-    (a, b) =>
-      b.size - a.size ||
-      (a.subject.faculty || []).length - (b.subject.faculty || []).length ||
-      b.section.studentCount - a.section.studentCount ||
-      String(a.section.sectionId).localeCompare(String(b.section.sectionId)) ||
-      String(a.subject.subjectCode).localeCompare(String(b.subject.subjectCode)) ||
-      a.index - b.index
-  );
+
+  // Hardest first:
+  // 1. Multi-period labs (size > 1)
+  // 2. Synchronized elective bundles (3 rooms & 3 faculty simultaneously)
+  // 3. Regular single-period sessions
+  sessions.sort((a, b) => {
+    if (a.size !== b.size) return b.size - a.size;
+    const aIsBundle = a.type === 'bundle' ? 1 : 0;
+    const bIsBundle = b.type === 'bundle' ? 1 : 0;
+    if (aIsBundle !== bIsBundle) return bIsBundle - aIsBundle;
+    const aFacCount = a.type === 'bundle' ? 1 : (a.subject?.faculty || []).length;
+    const bFacCount = b.type === 'bundle' ? 1 : (b.subject?.faculty || []).length;
+    if (aFacCount !== bFacCount) return aFacCount - bFacCount;
+    if (b.section.studentCount !== a.section.studentCount) {
+      return b.section.studentCount - a.section.studentCount;
+    }
+    const secCmp = String(a.section.sectionId).localeCompare(String(b.section.sectionId));
+    if (secCmp !== 0) return secCmp;
+    const aCode = a.type === 'bundle' ? 'ELECTIVE_BUNDLE' : a.subject.subjectCode;
+    const bCode = b.type === 'bundle' ? 'ELECTIVE_BUNDLE' : b.subject.subjectCode;
+    const subCmp = String(aCode).localeCompare(String(bCode));
+    if (subCmp !== 0) return subCmp;
+    return a.index - b.index;
+  });
+
   return sessions;
 }
 
 // ---- strategy 1: greedy -----------------------------------------------------
 
 function greedyStrategy(ctx) {
-  const { sections, subjects, classrooms, timeSlots, availabilityByFaculty, fixedEntries } = ctx;
+  const {
+    sections,
+    subjects,
+    classrooms,
+    timeSlots,
+    availabilityByFaculty,
+    fixedEntries = [],
+    sectionSubjectsMap,
+    electiveGroups,
+    sectionFacultyMap,
+  } = ctx;
 
   const days = groupSlotsByDay(timeSlots);
   const placed = fixedEntries.slice(); // everything scheduled so far (fixed + generated)
@@ -128,12 +341,89 @@ function greedyStrategy(ctx) {
   const sameSubjectOnDay = (section, subject, day) =>
     placed.some(
       (e) =>
-        idOf(e.section) === idOf(section._id) &&
-        idOf(e.subject) === idOf(subject._id) &&
+        isSameSection(e.section, section, section, ctx.allSections) &&
+        isSameSubject(e.subject, subject, subject, ctx.subjects) &&
         e.dayOfWeek === day
     );
 
-  for (const session of buildSessions(sections, subjects)) {
+  const sectionHasElectiveOnDay = (section, day) =>
+    placed.some(
+      (e) =>
+        isSameSection(e.section, section, section, ctx.allSections) &&
+        Boolean(e.electiveGroup) &&
+        e.dayOfWeek === day
+    );
+
+  for (const session of buildSessions(sections, subjects, sectionSubjectsMap, electiveGroups, sectionFacultyMap)) {
+    // Handling synchronized elective bundles
+    if (session.type === 'bundle') {
+      const { section, groups, size } = session;
+      const fail = (reason) =>
+        unscheduled.push({
+          sectionId: section.sectionId,
+          subjectCode: 'ELECTIVE_GROUPS (24CS562/24CS563)',
+          periodsInSession: size,
+          reason,
+        });
+
+      const missingFacGroup = groups.find((g) => !g.facultyIds || !g.facultyIds.length);
+      if (missingFacGroup) {
+        fail(`Elective ${missingFacGroup.group} has no assigned faculty`);
+        continue;
+      }
+
+      const candidates = buildCandidates(days, size);
+      if (!candidates.length) {
+        fail(`The time slots do not contain ${size} teaching periods`);
+        continue;
+      }
+
+      const offset = session.index % days.length;
+      const ordered = candidates
+        .map((c, i) => ({ c, i }))
+        .sort(
+          (a, b) =>
+            ((a.c.dayIndex - offset + days.length) % days.length) -
+              ((b.c.dayIndex - offset + days.length) % days.length) || a.i - b.i
+        )
+        .map((x) => x.c);
+
+      let accepted = null;
+      for (const pass of ['spread', 'any']) {
+        for (const cand of ordered) {
+          if (accepted) break;
+          if (pass === 'spread' && sectionHasElectiveOnDay(section, cand.day)) continue;
+
+          accepted = tryScheduleBundle({
+            cand,
+            section,
+            groups,
+            classrooms,
+            availabilityByFaculty,
+            placed,
+            timeSlots,
+            allFaculty: ctx.allFaculty,
+            allSections: ctx.allSections,
+            subjects,
+          });
+        }
+        if (accepted) break;
+      }
+
+      if (accepted) {
+        for (const entry of accepted) {
+          counter += 1;
+          const withId = { _id: `gen-${counter}`, ...entry };
+          placed.push(withId);
+          generated.push(withId);
+        }
+      } else {
+        fail('No conflict-free slot with 3 available theory classrooms and 3 available faculty members was found');
+      }
+      continue;
+    }
+
+    // Regular sessions
     const { section, subject, size } = session;
     const fail = (reason) =>
       unscheduled.push({
@@ -143,14 +433,16 @@ function greedyStrategy(ctx) {
         reason,
       });
 
-    const facultyIds = (subject.faculty || []).map(idOf);
+    const facultyIds =
+      session.facultyIds && session.facultyIds.length > 0
+        ? session.facultyIds.map(idOf)
+        : (subject.faculty || []).map(idOf);
     if (!facultyIds.length) {
       fail('The subject has no assigned faculty');
       continue;
     }
 
-    // Rooms that pass the room hard constraints. Smallest suitable room first, so large
-    // halls stay free for large sections (a simple heuristic, not an optimization).
+    // Rooms that pass the room hard constraints. Smallest suitable room first.
     const rooms = classrooms
       .filter((room) => checkRoomSuitability(subject, room, section).length === 0)
       .sort((a, b) => a.capacity - b.capacity || String(a.roomId).localeCompare(String(b.roomId)));
@@ -176,11 +468,9 @@ function greedyStrategy(ctx) {
       )
       .map((x) => x.c);
 
-    const blockers = {}; // how often each hard constraint blocked us (for the failure message)
+    const blockers = {};
     let accepted = null;
 
-    // Pass 1 avoids days where the section already has this subject (soft preference).
-    // Pass 2 drops that preference, so we still find a VALID place if one exists.
     for (const pass of ['spread', 'any']) {
       for (const cand of ordered) {
         if (accepted) break;
@@ -208,6 +498,10 @@ function greedyStrategy(ctx) {
                 timeSlots,
                 availabilityRecords: availabilityByFaculty.get(facultyId) || [],
                 existingEntries: placed,
+                classrooms,
+                allFaculty: ctx.allFaculty,
+                allSections: ctx.allSections,
+                subjects,
               })
             );
 
@@ -330,7 +624,16 @@ function generateTimetable(input, options = {}) {
     throw err;
   }
 
-  const { sections, subjects, classrooms, timeSlots, availability = [], fixedEntries = [] } = input;
+  const {
+    sections,
+    subjects,
+    classrooms,
+    timeSlots,
+    availability = [],
+    fixedEntries = [],
+    sectionSubjectsMap = null,
+    electiveGroups = null,
+  } = input;
   const allSections = input.allSections || sections;
 
   const availabilityByFaculty = new Map();
@@ -342,26 +645,39 @@ function generateTimetable(input, options = {}) {
 
   const { entries, unscheduled } = strategyFn({
     sections,
+    allSections,
+    allFaculty: input.allFaculty || null,
     subjects,
     classrooms,
     timeSlots,
     availabilityByFaculty,
     fixedEntries,
+    sectionSubjectsMap,
+    electiveGroups,
+    sectionFacultyMap: input.sectionFacultyMap || null,
   });
 
   // Safety net: re-check the finished result with the validator, whatever strategy made it.
   const audit = auditTimetable({
     entries: [...fixedEntries, ...entries],
     sections: allSections,
+    targetSections: sections,
     subjects,
     classrooms,
     timeSlots,
     availability,
+    allFaculty: input.allFaculty || null,
   });
   const generatedIds = new Set(entries.map((e) => idOf(e._id)));
   const myViolations = audit.violations.filter((v) => generatedIds.has(v.entryId));
 
-  const sessionsRequested = buildSessions(sections, subjects).length;
+  const sessionsRequested = buildSessions(
+    sections,
+    subjects,
+    sectionSubjectsMap,
+    electiveGroups,
+    input.sectionFacultyMap || null
+  ).length;
 
   return {
     strategy: strategyName,
@@ -389,4 +705,5 @@ module.exports = {
   buildCandidates,
   buildSessions,
   greedyStrategy,
+  tryScheduleBundle,
 };

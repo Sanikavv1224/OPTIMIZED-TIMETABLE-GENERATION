@@ -1,0 +1,504 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387c7"
+    },
+    "facultyId": "1-482761703",
+    "name": "Dr. Chandrika.J",
+    "department": "CSE",
+    "email": "jc@mcehassan.ac.in",
+    "designation": "Professor",
+    "phone": "9448871082",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387c8"
+    },
+    "facultyId": "1-482761699",
+    "name": "Dr. B Uma",
+    "department": "CSE",
+    "email": "bu@mcehassan.ac.in",
+    "designation": "Professor",
+    "phone": "9964911267",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387c9"
+    },
+    "facultyId": "1-482761711",
+    "name": "Dr. GeethaKiran A",
+    "department": "CSE",
+    "email": "agk@mcehassan.ac.in",
+    "designation": "Professor",
+    "phone": "9448179074",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387ca"
+    },
+    "facultyId": "1-7504428326",
+    "name": "Dr. Ananda Babu J",
+    "department": "CSE",
+    "email": "abj@mcehassan.ac.in",
+    "designation": "Professor and HOD",
+    "phone": "9844081383",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387cb"
+    },
+    "facultyId": "1-9317120882",
+    "name": "Dr. Balaji Prabhu B V",
+    "department": "CSE",
+    "email": "bvb@mcehassan.ac.in",
+    "designation": "Professor",
+    "phone": "8497883766",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387cc"
+    },
+    "facultyId": "1-482761707",
+    "name": "Mr. Shashidhara H.V",
+    "department": "CSE",
+    "email": "hvs@mcehassan.ac.in",
+    "designation": "Associate Professor",
+    "phone": "9844352124",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387cd"
+    },
+    "facultyId": "1-7339816401",
+    "name": "Dr. Keerthi Kumar H M",
+    "department": "CSE",
+    "email": "hmk@mcehassan.ac.in",
+    "designation": "Associate Professor",
+    "phone": "9886664922",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387ce"
+    },
+    "facultyId": "1-2978389382",
+    "name": "Dr. Kavyasri M N",
+    "department": "CSE",
+    "email": "mnk@mcehassan.ac.in",
+    "designation": "Associate Professor",
+    "phone": "9480943883",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387cf"
+    },
+    "facultyId": "1-475640507",
+    "name": "Dr. Sunitha. P",
+    "department": "CSE",
+    "email": "ps@mcehassan.ac.in",
+    "designation": "Associate Professor",
+    "phone": "8317362914",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387d0"
+    },
+    "facultyId": "1-738371760",
+    "name": "Mr. Vinod A M",
+    "department": "CSE",
+    "email": "amv@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "9844099118",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387d1"
+    },
+    "facultyId": "1-44070754955",
+    "name": "Mrs. Ayeesha Siddiqha",
+    "department": "CSE",
+    "email": "as@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "8951181548",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387d2"
+    },
+    "facultyId": "1-2193284389",
+    "name": "Mr. Keerthi K S",
+    "department": "CSE",
+    "email": "kks@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "9986699771",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387d3"
+    },
+    "facultyId": "1-3304869773",
+    "name": "Mr. Tejonidhi M R",
+    "department": "CSE",
+    "email": "tmr@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "9844051956",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387d4"
+    },
+    "facultyId": "1-3241842635",
+    "name": "Mrs. Shobha Chandra K",
+    "department": "CSE",
+    "email": "ksc@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "9886894539",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387d5"
+    },
+    "facultyId": "1-7504428206",
+    "name": "Dr. Harshitha S",
+    "department": "CSE",
+    "email": "sh@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "8050487592",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387d6"
+    },
+    "facultyId": "1-7504431986",
+    "name": "Mrs. Nithyashree R",
+    "department": "CSE",
+    "email": "rn@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "9743535868",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387d7"
+    },
+    "facultyId": "1-9321615564",
+    "name": "Mrs. Chandana H M",
+    "department": "CSE",
+    "email": "hmc@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "9739399866",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387d8"
+    },
+    "facultyId": "1-9321164201",
+    "name": "Mrs. Nayana R",
+    "department": "CSE",
+    "email": "nay@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "9008185849",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387d9"
+    },
+    "facultyId": "1-1077178842",
+    "name": "Mrs. Nivyashree R",
+    "department": "CSE",
+    "email": "rns@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "9742910271",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387da"
+    },
+    "facultyId": "1-11066641706",
+    "name": "Mr. Ravi Kumar D",
+    "department": "CSE",
+    "email": "rd@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "9686871518",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.528Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387db"
+    },
+    "facultyId": "1-770338650",
+    "name": "M S Prapulla Kumar",
+    "department": "CSE",
+    "email": "pms@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "9844990268",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.529Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.529Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387dc"
+    },
+    "facultyId": "1-471256721",
+    "name": "Mrs. Shruthi K R",
+    "department": "CSE",
+    "email": "skr@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "9611247880",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.529Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.529Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387dd"
+    },
+    "facultyId": "1-43385027521",
+    "name": "Mrs. Monika M M",
+    "department": "CSE",
+    "email": "mmm@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "9481756714",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.529Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.529Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387de"
+    },
+    "facultyId": "1-46927339082",
+    "name": "Mrs. D.Charitha",
+    "department": "CSE",
+    "email": "dc@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "8147009897",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.529Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.529Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387df"
+    },
+    "facultyId": "1-46927339103",
+    "name": "Ms. Ananya A",
+    "department": "CSE",
+    "email": "aa@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "9448742897",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.529Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.529Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387e0"
+    },
+    "facultyId": "1-46927339111",
+    "name": "Ms. Bimba Prasad",
+    "department": "CSE",
+    "email": "bim@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "9481929788",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.529Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.529Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387e1"
+    },
+    "facultyId": "1-44715303384",
+    "name": "Mrs. Prakruthi M B",
+    "department": "CSE",
+    "email": "pmb@mcehassan.ac.in",
+    "designation": "Assistant Professor",
+    "phone": "8971805650",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.529Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.529Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae63e6e1818bbf6a9eed6e3"
+    },
+    "facultyId": "1-1077178822",
+    "name": "MRS DEEPTHI C G",
+    "department": "CSE",
+    "email": "deepthi@gmail.com",
+    "createdAt": {
+      "$date": "2026-10-31T19:15:58.058Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T19:15:58.058Z"
+    },
+    "__v": 0
+  }
+]

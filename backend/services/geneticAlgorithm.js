@@ -32,8 +32,15 @@ const {
   groupSlotsByDay,
   buildCandidates,
   buildSessions,
+  tryScheduleBundle,
 } = require('./timetableGenerator');
-const { validateEntry, checkRoomSuitability, idOf } = require('./constraintValidator');
+const {
+  validateEntry,
+  checkRoomSuitability,
+  idOf,
+  isSameSection,
+  isSameSubject,
+} = require('./constraintValidator');
 const { calculateUtilization } = require('./utilizationCalculator');
 
 // ============================================================================
@@ -111,16 +118,55 @@ function checkOptions(o) {
 // Step 1 - describe the problem once (so the decoder is fast)
 // ============================================================================
 function prepareProblem(ctx) {
-  const { sections, subjects, classrooms, timeSlots, availabilityByFaculty, fixedEntries } = ctx;
+  const {
+    sections,
+    allSections,
+    subjects,
+    classrooms,
+    timeSlots,
+    availabilityByFaculty,
+    allFaculty,
+    fixedEntries,
+    sectionSubjectsMap,
+    electiveGroups,
+    sectionFacultyMap,
+  } = ctx;
 
   const days = groupSlotsByDay(timeSlots);
   // Same sessions, in the same order, that greedy uses. Session i of the GA = session i of greedy.
-  const sessions = buildSessions(sections, subjects);
+  const sessions = buildSessions(
+    sections,
+    subjects,
+    sectionSubjectsMap,
+    electiveGroups,
+    sectionFacultyMap
+  );
 
   const candidatesBySize = new Map(); // size -> list of back-to-back windows
   const infos = sessions.map((session) => {
+    if (session.type === 'bundle') {
+      const size = session.size || 1;
+      if (!candidatesBySize.has(size)) candidatesBySize.set(size, buildCandidates(days, size));
+      const candidates = candidatesBySize.get(size);
+      const missingFac = session.groups.find((g) => !g.facultyIds || !g.facultyIds.length);
+      const fixedReason = missingFac ? `Elective ${missingFac.group} has no assigned faculty` : null;
+      return {
+        session,
+        isBundle: true,
+        groups: session.groups,
+        size,
+        candidates,
+        facultyIds: [],
+        rooms: [],
+        fixedReason,
+      };
+    }
+
     const { section, subject, size } = session;
-    const facultyIds = (subject.faculty || []).map(idOf);
+    const facultyIds =
+      session.facultyIds && session.facultyIds.length > 0
+        ? session.facultyIds.map(idOf)
+        : (subject.faculty || []).map(idOf);
     // Rooms that pass the room hard constraints (capacity + type), smallest first - same order as greedy.
     const rooms = classrooms
       .filter((room) => checkRoomSuitability(subject, room, section).length === 0)
@@ -135,18 +181,23 @@ function prepareProblem(ctx) {
       fixedReason = 'No classroom is suitable for this subject and section size (check room type and capacity)';
     else if (!candidates.length) fixedReason = `The time slots do not contain ${size} back-to-back teaching periods`;
 
-    return { session, facultyIds, rooms, candidates, fixedReason };
+    return { session, isBundle: false, facultyIds, rooms, candidates, fixedReason };
   });
 
   return {
     sections,
+    allSections: allSections || sections,
+    allFaculty: allFaculty || [],
     subjects,
     classrooms,
     timeSlots,
     availabilityByFaculty,
     fixedEntries: fixedEntries || [],
     infos,
-    totalPeriods: sessions.reduce((sum, s) => sum + s.size, 0),
+    totalPeriods: sessions.reduce(
+      (sum, s) => sum + (s.type === 'bundle' ? s.groups.length : s.size),
+      0
+    ),
   };
 }
 
@@ -171,15 +222,53 @@ function decode(problem, chromosome) {
     const { section, subject, size } = info.session;
 
     const fail = (reason) => {
+      const code = info.isBundle ? 'ELECTIVE_GROUPS (24CS562/24CS563)' : subject?.subjectCode;
+      const periods = info.isBundle ? info.session.groups.length : size;
       failures.push({
         sessionIndex: sIdx,
-        item: { sectionId: section.sectionId, subjectCode: subject.subjectCode, periodsInSession: size, reason },
+        item: { sectionId: section.sectionId, subjectCode: code, periodsInSession: periods, reason },
       });
-      unscheduledPeriods += size;
+      unscheduledPeriods += periods;
     };
 
     if (info.fixedReason) {
       fail(info.fixedReason);
+      continue;
+    }
+
+    if (info.isBundle) {
+      const C = info.candidates.length;
+      let accepted = null;
+      searchBundle: for (let ci = 0; ci < C; ci += 1) {
+        const cand = info.candidates[(gene.cand + ci) % C];
+        const res = tryScheduleBundle({
+          cand,
+          section: info.session.section,
+          groups: info.session.groups,
+          classrooms: problem.classrooms,
+          availabilityByFaculty: problem.availabilityByFaculty,
+          placed,
+          timeSlots: problem.timeSlots,
+          allFaculty: problem.allFaculty,
+          allSections: problem.allSections,
+          subjects: problem.subjects,
+        });
+        if (res) {
+          accepted = res;
+          break searchBundle;
+        }
+      }
+
+      if (accepted) {
+        for (const entry of accepted) {
+          counter += 1;
+          const withId = { _id: `gen-${counter}`, ...entry };
+          placed.push(withId);
+          entries.push(withId);
+        }
+      } else {
+        fail('No conflict-free slot with 3 available theory classrooms and 3 available faculty members was found');
+      }
       continue;
     }
 
@@ -218,6 +307,10 @@ function decode(problem, chromosome) {
               timeSlots: problem.timeSlots,
               availabilityRecords,
               existingEntries: placed,
+              classrooms: problem.classrooms,
+              allFaculty: problem.allFaculty,
+              allSections: problem.allSections,
+              subjects: problem.subjects,
             });
             if (problems.length) {
               problems.forEach((p) => {
@@ -360,15 +453,41 @@ function chromosomeFromGreedy(problem, greedyResult) {
   const genes = problem.infos.map(() => ({ cand: 0, fac: 0, room: 0 }));
   let pos = 0;
   problem.infos.forEach((info, i) => {
+    if (info.isBundle) {
+      const groupCount = info.session.groups.length;
+      const chunk = greedyResult.entries.slice(pos, pos + groupCount);
+      const matches =
+        chunk.length === groupCount &&
+        chunk.every(
+          (e) =>
+            isSameSection(e.section, info.session.section, info.session.section, problem.allSections) &&
+            e.electiveGroup
+        );
+      if (!matches) return;
+      pos += groupCount;
+      const first = chunk[0];
+      const ci = info.candidates.findIndex(
+        (c) => c.day === first.dayOfWeek && c.slots[0].startTime === first.startTime
+      );
+      if (ci >= 0) genes[i] = { cand: ci, fac: 0, room: 0 };
+      return;
+    }
+
     const { section, subject, size } = info.session;
     const chunk = greedyResult.entries.slice(pos, pos + size);
     const matches =
       chunk.length === size &&
-      chunk.every((e) => idOf(e.section) === idOf(section._id) && idOf(e.subject) === idOf(subject._id));
+      chunk.every(
+        (e) =>
+          isSameSection(e.section, section, section, problem.allSections) &&
+          isSameSubject(e.subject, subject, subject, problem.subjects)
+      );
     if (!matches) return; // greedy could not place this session
     pos += size;
     const first = chunk[0];
-    const ci = info.candidates.findIndex((c) => c.day === first.dayOfWeek && c.slots[0].startTime === first.startTime);
+    const ci = info.candidates.findIndex(
+      (c) => c.day === first.dayOfWeek && c.slots[0].startTime === first.startTime
+    );
     const fi = info.facultyIds.indexOf(idOf(first.faculty));
     const ri = info.rooms.findIndex((r) => idOf(r._id) === idOf(first.classroom));
     if (ci >= 0 && fi >= 0 && ri >= 0) genes[i] = { cand: ci, fac: fi, room: ri };

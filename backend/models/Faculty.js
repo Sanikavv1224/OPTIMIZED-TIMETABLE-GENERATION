@@ -27,6 +27,7 @@ const facultySchema = new mongoose.Schema(
       match: [/^[^\s@]+@[^\s@]+\.[^\s@]+$/, 'email is not a valid email address'],
     },
     designation: { type: String, trim: true }, // optional
+    phone: { type: String, trim: true }, // optional
   },
   { timestamps: true }
 );

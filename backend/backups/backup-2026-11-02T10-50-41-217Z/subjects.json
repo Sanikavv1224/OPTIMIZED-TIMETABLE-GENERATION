@@ -1,0 +1,706 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387e2"
+    },
+    "subjectCode": "24CS501",
+    "courseCode": "24CS501",
+    "subjectName": "Finite Automata and Formal Languages (Lecture)",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "theory",
+    "periodsPerWeek": 2,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387e3"
+    },
+    "subjectCode": "24CS501-T",
+    "courseCode": "24CS501",
+    "subjectName": "Finite Automata and Formal Languages (Tutorial)",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "theory",
+    "periodsPerWeek": 2,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387e4"
+    },
+    "subjectCode": "24CS502",
+    "courseCode": "24CS502",
+    "subjectName": "Software Engineering and Project Management",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387e5"
+    },
+    "subjectCode": "24CS503",
+    "courseCode": "24CS503",
+    "subjectName": "Computer Networks",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387e6"
+    },
+    "subjectCode": "24CS503-L",
+    "courseCode": "24CS503",
+    "subjectName": "Computer Networks Laboratory",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "laboratory",
+    "periodsPerWeek": 2,
+    "periodsPerSession": 2,
+    "faculty": [],
+    "requiresLab": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387e7"
+    },
+    "subjectCode": "24CS504",
+    "courseCode": "24CS504",
+    "subjectName": "Computer Graphics and Visualization",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "theory",
+    "periodsPerWeek": 2,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387e8"
+    },
+    "subjectCode": "24CS504-L",
+    "courseCode": "24CS504",
+    "subjectName": "Computer Graphics and Visualization Laboratory",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "laboratory",
+    "periodsPerWeek": 2,
+    "periodsPerSession": 2,
+    "faculty": [],
+    "requiresLab": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387e9"
+    },
+    "subjectCode": "24CS505",
+    "courseCode": "24CS505",
+    "subjectName": "Web Programming Laboratory",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "laboratory",
+    "periodsPerWeek": 2,
+    "periodsPerSession": 2,
+    "faculty": [],
+    "requiresLab": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387ea"
+    },
+    "subjectCode": "24CS562",
+    "courseCode": "24CS562",
+    "subjectName": "Data Mining and Warehousing",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387eb"
+    },
+    "subjectCode": "24CS563",
+    "courseCode": "24CS563",
+    "subjectName": "Internet of Things",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387ec"
+    },
+    "subjectCode": "24CS507",
+    "courseCode": "24CS507",
+    "subjectName": "Mini Project",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "practical",
+    "periodsPerWeek": 2,
+    "periodsPerSession": 2,
+    "faculty": [],
+    "requiresLab": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387ed"
+    },
+    "subjectCode": "24RIP",
+    "courseCode": "24RIP",
+    "subjectName": "Research Methodology and IPR",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.605Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387ee"
+    },
+    "subjectCode": "24EVS",
+    "courseCode": "24EVS",
+    "subjectName": "Environmental Studies",
+    "department": "CSE",
+    "semester": 5,
+    "subjectType": "practical",
+    "periodsPerWeek": 2,
+    "periodsPerSession": 2,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.606Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.606Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c81d"
+    },
+    "subjectCode": "25MACS301",
+    "courseCode": "25MACS301",
+    "subjectName": "Mathematics-III for Computer Science Engineering",
+    "department": "CSE",
+    "semester": 3,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c81e"
+    },
+    "subjectCode": "25CS302",
+    "courseCode": "25CS302",
+    "subjectName": "Digital Design and Computer Organization",
+    "department": "CSE",
+    "semester": 3,
+    "subjectType": "theory",
+    "periodsPerWeek": 5,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c81f"
+    },
+    "subjectCode": "25CS303",
+    "courseCode": "25CS303",
+    "subjectName": "Data Structures and its Applications",
+    "department": "CSE",
+    "semester": 3,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c820"
+    },
+    "subjectCode": "25CS304",
+    "courseCode": "25CS304",
+    "subjectName": "Object Oriented Programming with Java",
+    "department": "CSE",
+    "semester": 3,
+    "subjectType": "theory",
+    "periodsPerWeek": 5,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c821"
+    },
+    "subjectCode": "25CS305",
+    "courseCode": "25CS305",
+    "subjectName": "Data Structures Laboratory",
+    "department": "CSE",
+    "semester": 3,
+    "subjectType": "laboratory",
+    "periodsPerWeek": 2,
+    "periodsPerSession": 2,
+    "faculty": [],
+    "requiresLab": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c822"
+    },
+    "subjectCode": "25CS306",
+    "courseCode": "25CS306",
+    "subjectName": "Unix and Shell Programming Laboratory",
+    "department": "CSE",
+    "semester": 3,
+    "subjectType": "laboratory",
+    "periodsPerWeek": 2,
+    "periodsPerSession": 2,
+    "faculty": [],
+    "requiresLab": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c823"
+    },
+    "subjectCode": "25PT1",
+    "courseCode": "25PT1",
+    "subjectName": "Placement Training I",
+    "department": "CSE",
+    "semester": 3,
+    "subjectType": "theory",
+    "periodsPerWeek": 1,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c824"
+    },
+    "subjectCode": "23CS701",
+    "courseCode": "23CS701",
+    "subjectName": "System Software and Compiler Design",
+    "department": "CSE",
+    "semester": 7,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c825"
+    },
+    "subjectCode": "23CS702",
+    "courseCode": "23CS702",
+    "subjectName": "Network Security and Cyber Law",
+    "department": "CSE",
+    "semester": 7,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c826"
+    },
+    "subjectCode": "23CS703",
+    "courseCode": "23CS703",
+    "subjectName": "Main Project Phase-II",
+    "department": "CSE",
+    "semester": 7,
+    "subjectType": "practical",
+    "periodsPerWeek": 4,
+    "periodsPerSession": 2,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c827"
+    },
+    "subjectCode": "23CS751",
+    "courseCode": "23CS751",
+    "subjectName": "Pattern Recognition",
+    "department": "CSE",
+    "semester": 7,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c828"
+    },
+    "subjectCode": "23CS752",
+    "courseCode": "23CS752",
+    "subjectName": "Big Data Analytics",
+    "department": "CSE",
+    "semester": 7,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c829"
+    },
+    "subjectCode": "23CS753",
+    "courseCode": "23CS753",
+    "subjectName": "Cloud Computing",
+    "department": "CSE",
+    "semester": 7,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c82a"
+    },
+    "subjectCode": "23CS754",
+    "courseCode": "23CS754",
+    "subjectName": "Green Computing",
+    "department": "CSE",
+    "semester": 7,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c82b"
+    },
+    "subjectCode": "23CS755",
+    "courseCode": "23CS755",
+    "subjectName": "Natural Language Processing",
+    "department": "CSE",
+    "semester": 7,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c82c"
+    },
+    "subjectCode": "23CS756",
+    "courseCode": "23CS756",
+    "subjectName": "Cyber Security",
+    "department": "CSE",
+    "semester": 7,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c82d"
+    },
+    "subjectCode": "23OECS71",
+    "courseCode": "23OECS71",
+    "subjectName": "Introduction to Data Science",
+    "department": "CSE",
+    "semester": 7,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.315Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c82e"
+    },
+    "subjectCode": "23OECS72",
+    "courseCode": "23OECS72",
+    "subjectName": "IoT and its Applications",
+    "department": "CSE",
+    "semester": 7,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.316Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.316Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae5a1439ee457cbcc05c82f"
+    },
+    "subjectCode": "23OECS73",
+    "courseCode": "23OECS73",
+    "subjectName": "Introduction to Big Data",
+    "department": "CSE",
+    "semester": 7,
+    "subjectType": "theory",
+    "periodsPerWeek": 3,
+    "periodsPerSession": 1,
+    "faculty": [],
+    "requiresLab": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-31T08:05:23.316Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T08:05:23.316Z"
+    }
+  }
+]

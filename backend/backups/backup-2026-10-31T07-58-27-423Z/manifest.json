@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-10-31T07:58:27.646Z",
+  "database": "test",
+  "collections": {
+    "utilizationresults": 0,
+    "faculties": 27,
+    "subjects": 13,
+    "classrooms": 5,
+    "facultyavailabilities": 0,
+    "timeslots": 39,
+    "sections": 4,
+    "timetables": 104
+  }
+}

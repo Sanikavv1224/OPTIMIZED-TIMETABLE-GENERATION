@@ -1,0 +1,92 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387c2"
+    },
+    "roomId": "CRB1",
+    "roomName": "CRB1",
+    "capacity": 65,
+    "roomType": "classroom",
+    "department": "CSE",
+    "facilities": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.434Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.434Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387c3"
+    },
+    "roomId": "CRB2",
+    "roomName": "CRB2",
+    "capacity": 65,
+    "roomType": "classroom",
+    "department": "CSE",
+    "facilities": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.435Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.435Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387c4"
+    },
+    "roomId": "CS305",
+    "roomName": "CS305",
+    "capacity": 65,
+    "roomType": "classroom",
+    "department": "CSE",
+    "facilities": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.435Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.435Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387c5"
+    },
+    "roomId": "CSLAB2",
+    "roomName": "CSLAB2",
+    "capacity": 65,
+    "roomType": "laboratory",
+    "department": "CSE",
+    "facilities": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.435Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.435Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387c6"
+    },
+    "roomId": "HONEYWELL LAB",
+    "roomName": "HONEYWELL LAB",
+    "capacity": 65,
+    "roomType": "laboratory",
+    "department": "CSE",
+    "facilities": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.435Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.435Z"
+    }
+  }
+]

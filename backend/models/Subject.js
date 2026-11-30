@@ -14,6 +14,12 @@ const subjectSchema = new mongoose.Schema(
       uppercase: true,
       immutable: true,
     },
+    // Optional parent course code (e.g. "24CS503" for "24CS503-L")
+    courseCode: {
+      type: String,
+      trim: true,
+      uppercase: true,
+    },
     subjectName: {
       type: String,
       required: [true, 'subjectName is required'],
@@ -56,21 +62,22 @@ const subjectSchema = new mongoose.Schema(
       validate: isInteger,
     },
     // One or more teachers who may teach this subject.
-    faculty: {
-      type: [{ type: mongoose.Schema.Types.ObjectId, ref: 'Faculty' }],
-      validate: {
-        validator: (arr) =>
-          Array.isArray(arr) &&
-          arr.length > 0 &&
-          new Set(arr.map(String)).size === arr.length,
-        message: 'faculty must contain at least one faculty id, with no duplicates',
-      },
-    },
-    // Does this subject need a laboratory room? Defaults to true for practical/laboratory subjects.
+    // Eligible teachers can be provided during timetable generation.
+faculty: {
+  type: [{ type: mongoose.Schema.Types.ObjectId, ref: 'Faculty' }],
+  default: [],
+  validate: {
+    validator: (arr) =>
+      Array.isArray(arr) &&
+      new Set(arr.map(String)).size === arr.length,
+    message: 'faculty must not contain duplicate faculty ids',
+  },
+},
+    // Does this subject need a laboratory room? Defaults to true for laboratory subjects.
     requiresLab: {
       type: Boolean,
       default: function () {
-        return this.subjectType !== 'theory';
+        return this.subjectType === 'laboratory';
       },
     },
   },
@@ -88,10 +95,10 @@ subjectSchema.pre('validate', async function () {
       );
     }
   }
-  if (this.subjectType && this.subjectType !== 'theory' && this.requiresLab === false) {
+  if (this.subjectType === 'laboratory' && this.requiresLab === false) {
     this.invalidate(
       'requiresLab',
-      'practical/laboratory subjects must have requiresLab = true',
+      'laboratory subjects must have requiresLab = true',
       this.requiresLab
     );
   }

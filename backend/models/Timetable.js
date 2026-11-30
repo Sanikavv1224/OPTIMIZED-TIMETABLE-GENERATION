@@ -27,6 +27,18 @@ const timetableSchema = new mongoose.Schema(
       required: [true, 'endTime is required'],
       match: [TIME_REGEX, 'endTime must be in 24-hour HH:mm format'],
     },
+    // Optional student subgroup identifier (e.g. "Group 1", "Group 2", "Group 3").
+    // null for standard whole-section classes.
+    electiveGroup: {
+      type: String,
+      default: null,
+      trim: true,
+    },
+    // Optional student enrolment count for subgroup capacity checking.
+    studentCount: {
+      type: Number,
+      default: null,
+    },
   },
   { timestamps: true }
 );
@@ -37,10 +49,14 @@ timetableSchema.pre('validate', async function () {
   }
 });
 
-// Safety net at the database level: the same section / faculty / classroom can never
-// hold two entries that start at the same time on the same day.
-// (The services also detect partial overlaps and give friendly messages.)
-timetableSchema.index({ section: 1, dayOfWeek: 1, startTime: 1 }, { unique: true });
+// Safety net at the database level:
+// - Same section cannot hold two entries with the same electiveGroup (or two regular classes where electiveGroup is null)
+//   at the same day and start time.
+// - Faculty and classroom uniqueness strictly prevents simultaneous clashes across all sections and semesters.
+timetableSchema.index(
+  { section: 1, dayOfWeek: 1, startTime: 1, electiveGroup: 1 },
+  { unique: true }
+);
 timetableSchema.index({ faculty: 1, dayOfWeek: 1, startTime: 1 }, { unique: true });
 timetableSchema.index({ classroom: 1, dayOfWeek: 1, startTime: 1 }, { unique: true });
 timetableSchema.index({ subject: 1 });

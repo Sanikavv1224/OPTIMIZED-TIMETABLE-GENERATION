@@ -7,6 +7,9 @@
 // The connection string is NEVER printed or sent to API clients.
 const mongoose = require('mongoose');
 
+let isConnecting = false;
+let reconnectTimer = null;
+
 const connectDB = async () => {
   const uri = process.env.MONGO_URI || process.env.MONGODB_URI;
 
@@ -16,9 +19,39 @@ const connectDB = async () => {
     );
   }
 
-  await mongoose.connect(uri);
-  // Only the database name is logged, never the credentials.
+  await mongoose.connect(uri, {
+    serverSelectionTimeoutMS: 5000,
+  });
   console.log(`MongoDB connected (database: ${mongoose.connection.name})`);
+
+  // Ensure database indexes match current schema and automatically drop stale indexes
+  const Timetable = require('../models/Timetable');
+  await Timetable.syncIndexes().catch((err) => {
+    console.warn(`[MongoDB] Timetable index sync warning: ${err.message}`);
+  });
 };
 
-module.exports = connectDB;
+const scheduleReconnect = () => {
+  if (reconnectTimer) return;
+  reconnectTimer = setInterval(async () => {
+    if (mongoose.connection.readyState === 1) {
+      clearInterval(reconnectTimer);
+      reconnectTimer = null;
+      return;
+    }
+    if (isConnecting) return;
+    isConnecting = true;
+    try {
+      await connectDB();
+      clearInterval(reconnectTimer);
+      reconnectTimer = null;
+      console.log('MongoDB connection established successfully!');
+    } catch {
+      // Silent retry every 5s
+    } finally {
+      isConnecting = false;
+    }
+  }, 5000);
+};
+
+module.exports = { connectDB, scheduleReconnect };

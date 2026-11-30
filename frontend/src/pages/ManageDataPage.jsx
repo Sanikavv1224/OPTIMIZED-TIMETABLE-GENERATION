@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Alert, PageHeader } from '../components/ui/index.js';
 import ResourceManager from '../components/data/ResourceManager.jsx';
+import FacultyAvailabilityManager from '../components/data/FacultyAvailabilityManager.jsx';
 import { RESOURCE_TABS } from '../config/resources.jsx';
 
 export default function ManageDataPage() {
@@ -28,8 +29,12 @@ export default function ManageDataPage() {
           ))}
         </div>
 
-        {/* key = remount on tab change, so search text and dialogs reset */}
-        <ResourceManager key={config.key} config={config} />
+        {/* Render specialized manager for faculty availability, and standard resource manager for other tabs */}
+        {active === 'availability' ? (
+          <FacultyAvailabilityManager key="availability" />
+        ) : (
+          <ResourceManager key={config.key} config={config} />
+        )}
       </div>
     </>
   );

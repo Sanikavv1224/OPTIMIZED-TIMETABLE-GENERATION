@@ -9,7 +9,7 @@ const createCrudController = require('../utils/crudFactory');
 module.exports = createCrudController({
   Model: Faculty,
   resourceName: 'Faculty',
-  createFields: ['facultyId', 'name', 'department', 'email', 'designation'],
+  createFields: ['facultyId', 'name', 'department', 'email', 'designation', 'phone'],
   immutableFields: ['facultyId'], // the business id can never change
   filterFields: ['department', 'designation'],
   sort: { facultyId: 1 },

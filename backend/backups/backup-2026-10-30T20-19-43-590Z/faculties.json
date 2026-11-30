@@ -1,0 +1,82 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae1d34a26bac04bd88cb698"
+    },
+    "facultyId": "F001",
+    "name": "BALAJI",
+    "department": "CSE",
+    "email": "bvbmcehassan@gmail.com",
+    "createdAt": {
+      "$date": "2026-10-28T10:49:46.861Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T10:49:46.861Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae1d37426bac04bd88cb69d"
+    },
+    "facultyId": "F002",
+    "name": "AYEESHA",
+    "department": "CSE",
+    "email": "ayeesha@gmail.com",
+    "createdAt": {
+      "$date": "2026-10-28T10:50:28.624Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T10:50:28.624Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae1d94426bac04bd88cb887"
+    },
+    "facultyId": "F003",
+    "name": "PRIYA",
+    "department": "CSE",
+    "email": "priya@gmail.com",
+    "createdAt": {
+      "$date": "2026-10-28T11:15:16.811Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T11:15:16.811Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae1d96626bac04bd88cb88c"
+    },
+    "facultyId": "F004",
+    "name": "SNEHA",
+    "department": "CSE",
+    "email": "sneha@gmail.com",
+    "createdAt": {
+      "$date": "2026-10-28T11:15:50.266Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T11:15:50.266Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae1d98326bac04bd88cb891"
+    },
+    "facultyId": "FOO5",
+    "name": "KIRAN",
+    "department": "CSE",
+    "email": "kiran@gmail.com",
+    "createdAt": {
+      "$date": "2026-10-28T11:16:19.952Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T11:16:19.952Z"
+    },
+    "__v": 0
+  }
+]

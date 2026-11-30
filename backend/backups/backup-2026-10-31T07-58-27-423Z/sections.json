@@ -1,0 +1,74 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387be"
+    },
+    "sectionId": "CSE-5A",
+    "department": "CSE",
+    "academicYear": "2026-2027",
+    "semester": 5,
+    "sectionName": "A",
+    "studentCount": 60,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.356Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.356Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387bf"
+    },
+    "sectionId": "CSE-5B",
+    "department": "CSE",
+    "academicYear": "2026-2027",
+    "semester": 5,
+    "sectionName": "B",
+    "studentCount": 60,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.357Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.357Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387c0"
+    },
+    "sectionId": "CSE-5C",
+    "department": "CSE",
+    "academicYear": "2026-2027",
+    "semester": 5,
+    "sectionName": "C",
+    "studentCount": 65,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.357Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.357Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ae4fbe16464075171f387c1"
+    },
+    "sectionId": "CSE-5D",
+    "department": "CSE",
+    "academicYear": "2026-2027",
+    "semester": 5,
+    "sectionName": "D",
+    "studentCount": 65,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-10-30T20:19:45.357Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T20:19:45.357Z"
+    }
+  }
+]

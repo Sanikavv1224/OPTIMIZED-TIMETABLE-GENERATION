@@ -20,6 +20,8 @@ export const listTimetable = async (query) => (await get('/timetable', { query }
 export const validateTimetable = async () => (await get('/timetable/validate')).data;
 // body: { strategy, sectionIds?, replaceExisting?, dryRun? }
 export const generateTimetable = async (payload) => (await post('/timetable/generate', payload)).data;
+export const saveTimetable = async (entries, replaceExisting = true) =>
+  (await post('/timetable', { entries, replaceExisting })).data;
 
 // ---- Utilization ----
 export const getUtilization = async () => (await get('/utilization')).data;

@@ -195,7 +195,7 @@ export const availabilityConfig = {
   title: 'Faculty availability',
   singular: 'Availability rule',
   description:
-    'No rules = always available. An "unavailable" rule blocks those hours. If a teacher has any "available" rule, they can ONLY be scheduled inside their available hours.',
+    'All 27 MCE CSE faculty members are available across all 39 weekly teaching periods by default. An empty collection indicates full availability. Only explicitly configured unavailable restrictions are stored in MongoDB.',
   lookups: ['faculty'],
   requiredLookups: ['faculty'],
   fields: [

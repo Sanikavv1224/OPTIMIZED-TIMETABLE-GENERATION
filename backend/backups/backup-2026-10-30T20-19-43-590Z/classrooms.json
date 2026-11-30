@@ -1,0 +1,86 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae2080326bac04bd88cbddf"
+    },
+    "roomId": "R101",
+    "roomName": "CLASSROOM 101",
+    "capacity": 60,
+    "roomType": "classroom",
+    "department": "CSE",
+    "facilities": [
+      "Projector",
+      "Whiteboard"
+    ],
+    "createdAt": {
+      "$date": "2026-10-28T14:34:43.949Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:34:43.949Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae2082626bac04bd88cbde4"
+    },
+    "roomId": "CR102",
+    "roomName": "CLASSROOM 102",
+    "capacity": 60,
+    "roomType": "classroom",
+    "department": "CSE",
+    "facilities": [
+      "Projector",
+      "Whiteboard"
+    ],
+    "createdAt": {
+      "$date": "2026-10-28T14:35:18.480Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:35:18.480Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae2084b26bac04bd88cbde9"
+    },
+    "roomId": "CE103",
+    "roomName": "CLASSROOM 103",
+    "capacity": 55,
+    "roomType": "classroom",
+    "department": "CSE",
+    "facilities": [
+      "Whiteboard"
+    ],
+    "createdAt": {
+      "$date": "2026-10-28T14:35:55.616Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:35:55.616Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae2087e26bac04bd88cbdee"
+    },
+    "roomId": "CR104",
+    "roomName": "CLASSROOM 104",
+    "capacity": 60,
+    "roomType": "laboratory",
+    "department": "CSE",
+    "facilities": [
+      "Computers",
+      "Projector",
+      "Whiteboard"
+    ],
+    "createdAt": {
+      "$date": "2026-10-28T14:36:46.801Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:36:46.801Z"
+    },
+    "__v": 0
+  }
+]

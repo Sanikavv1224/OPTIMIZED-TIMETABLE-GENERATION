@@ -1,0 +1,290 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae20b7026bac04bd88cbe5d"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:49:20.635Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:49:20.635Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20b8126bac04bd88cbe63"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:49:37.635Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:49:37.635Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20b9926bac04bd88cbe69"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "11:15",
+    "endTime": "12:15",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:50:01.801Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:50:01.801Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20bbc26bac04bd88cbe6f"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "12:15",
+    "endTime": "13:15",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:50:36.715Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:50:36.715Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20bce26bac04bd88cbe75"
+    },
+    "dayOfWeek": "Monday",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:50:55.062Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:50:55.062Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20c0126bac04bd88cbe7b"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:51:46.161Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:51:46.161Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20c0f26bac04bd88cbe81"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:51:59.245Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:51:59.245Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20c2e26bac04bd88cbe87"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "11:15",
+    "endTime": "12:15",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:52:30.996Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:52:30.996Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20c4726bac04bd88cbe8d"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "12:15",
+    "endTime": "13:15",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:52:56.879Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:52:56.879Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20c5d26bac04bd88cbe93"
+    },
+    "dayOfWeek": "Tuesday",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:53:17.690Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:53:17.690Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20c9d26bac04bd88cbe99"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:54:21.572Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:54:21.572Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20cb126bac04bd88cbe9f"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:54:42.183Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:54:42.183Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20cc326bac04bd88cbea5"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "11:15",
+    "endTime": "12:15",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:54:59.238Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:54:59.238Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20cd126bac04bd88cbeab"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "12:15",
+    "endTime": "13:15",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:55:13.710Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:55:13.710Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae20d0126bac04bd88cbeb1"
+    },
+    "dayOfWeek": "Wednesday",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-28T14:56:01.235Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T14:56:01.235Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae4325ed4d1b59c9af2ec39"
+    },
+    "dayOfWeek": "Saturday",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-30T05:59:59.043Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T06:01:17.888Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae432c1d4d1b59c9af2ec46"
+    },
+    "dayOfWeek": "Saturday",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-30T06:01:37.850Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T06:01:37.850Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ae432d2d4d1b59c9af2ec4c"
+    },
+    "dayOfWeek": "Saturday",
+    "startTime": "11:15",
+    "endTime": "12:15",
+    "slotType": "teaching",
+    "createdAt": {
+      "$date": "2026-10-30T06:01:55.054Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T06:01:55.054Z"
+    },
+    "__v": 0
+  }
+]

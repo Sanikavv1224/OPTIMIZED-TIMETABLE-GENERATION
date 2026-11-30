@@ -25,21 +25,48 @@ export function buildGrid(timeSlots, entries) {
       existing.type = 'teaching';
     }
   });
+
+  // Inject official break periods:
+  // Tea Break: 10:30 AM – 11:00 AM
+  // Lunch Break: 1:00 PM – 2:00 PM (13:00 – 14:00)
+  const BREAK_PERIODS = [
+    { start: '10:30', end: '11:00', type: 'tea', label: 'Tea Break', timing: '10:30 AM – 11:00 AM' },
+    { start: '13:00', end: '14:00', type: 'lunch', label: 'Lunch Break', timing: '1:00 PM – 2:00 PM' },
+  ];
+
+  BREAK_PERIODS.forEach((b) => {
+    const key = `${b.start}|${b.end}`;
+    if (!rowMap.has(key)) {
+      rowMap.set(key, { key, start: b.start, end: b.end, type: b.type, label: b.label, timing: b.timing });
+    }
+  });
+
   const rows = [...rowMap.values()].sort((a, b) => a.start.localeCompare(b.start));
 
   const byCell = new Map();
-  entries.forEach((entry) => byCell.set(`${entry.dayOfWeek}|${entry.startTime}|${entry.endTime}`, entry));
+  entries.forEach((entry) => {
+    const key = `${entry.dayOfWeek}|${entry.startTime}|${entry.endTime}`;
+    if (!byCell.has(key)) byCell.set(key, []);
+    byCell.get(key).push(entry);
+  });
 
   let placed = 0;
   const filledRows = rows.map((row) => {
+    if (row.type !== 'teaching') {
+      return row;
+    }
     const cells = {};
     days.forEach((day) => {
-      const entry = byCell.get(`${day}|${row.start}|${row.end}`) || null;
+      const cellEntries = byCell.get(`${day}|${row.start}|${row.end}`) || [];
       const slotExists = timeSlots.some(
         (s) => s.dayOfWeek === day && s.startTime === row.start && s.endTime === row.end
       );
-      cells[day] = { entry, slotExists };
-      if (entry) placed += 1;
+      cells[day] = {
+        entry: cellEntries[0] || null,
+        entries: cellEntries,
+        slotExists,
+      };
+      placed += cellEntries.length;
     });
     return { ...row, cells };
   });
@@ -60,7 +87,7 @@ export function summarizeRun(result, teachingSlots, requestMs) {
 
   return {
     strategy: result.strategy,
-    optimizedFlag: result.optimized,
+    optimizedFlag: result.optimizedFlag !== undefined ? result.optimizedFlag : (result.optimized ?? false),
     sessionsRequested: result.stats.sessionsRequested,
     sessionsScheduled: result.stats.sessionsScheduled,
     sessionsUnscheduled: result.stats.sessionsUnscheduled,

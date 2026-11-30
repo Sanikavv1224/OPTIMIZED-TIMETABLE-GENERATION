@@ -163,10 +163,16 @@ async function main() {
 
   console.log('\nGeneration, validation and utilization');
   const dry = await call('POST', '/timetable/generate', { dryRun: true });
-  expectStatus('dry run succeeds', dry, 200);
+  expectStatus('dry run (greedy) succeeds', dry, 200);
   expect('dry run schedules every session', dry.json.data && dry.json.data.unscheduled.length === 0, JSON.stringify(dry.json.data && dry.json.data.unscheduled));
   expect('result is NOT claimed to be optimized', dry.json.data && dry.json.data.optimized === false);
-  expectStatus('unknown strategy is rejected', await call('POST', '/timetable/generate', { strategy: 'genetic', dryRun: true }), 400);
+  // The genetic strategy IS now registered; test a truly unknown strategy name.
+  expectStatus('unknown strategy is rejected', await call('POST', '/timetable/generate', { strategy: 'no-such-strategy', dryRun: true }), 400);
+  // GA dry run should also succeed.
+  const dryGA = await call('POST', '/timetable/generate', { strategy: 'genetic', dryRun: true });
+  expectStatus('genetic algorithm dry run succeeds', dryGA, 200);
+  expect('genetic dry run schedules every session', dryGA.json.data && dryGA.json.data.unscheduled.length === 0, JSON.stringify(dryGA.json.data && dryGA.json.data.unscheduled));
+  expect('genetic result is NOT claimed to be optimized', dryGA.json.data && dryGA.json.data.optimized === false);
   expectStatus('bad option type is rejected', await call('POST', '/timetable/generate', { dryRun: 'yes' }), 400);
 
   const gen = await call('POST', '/timetable/generate', {});
